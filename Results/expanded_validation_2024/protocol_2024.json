@@ -1,0 +1,40 @@
+{
+  "evaluation_year": 2024,
+  "eligible_dates": 362,
+  "training_years_lightgbm": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+  ],
+  "lookback_hours": 336,
+  "horizon_hours": 24,
+  "zones": [
+    "COAST",
+    "EAST",
+    "FWEST",
+    "NORTH",
+    "NCENT",
+    "SOUTH",
+    "SCENT",
+    "WEST"
+  ],
+  "models": [
+    "Seasonal naive",
+    "LightGBM",
+    "Timestral independent",
+    "Timestral joint",
+    "TimesFM 3 independent",
+    "TimesFM 3 joint"
+  ],
+  "input": "load history only for TSFMs",
+  "timestral_checkpoint": "mistralai/Timestral-28M",
+  "timesfm_checkpoint": "google/timesfm-3.0-pytorch",
+  "timesfm_symmetric_averaging": false,
+  "timestral_device": "cpu",
+  "timesfm_device": "cuda",
+  "zero_shot_foundation_models": true,
+  "no_2025_test_loaded": true,
+  "note": "2024 used to validate and lock choices; 2025 remains untouched"
+}
