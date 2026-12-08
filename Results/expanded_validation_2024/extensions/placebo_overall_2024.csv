@@ -1,0 +1,5 @@
+variant,MAE_MW,gain_vs_independent_MW,share_of_real_joint_gain_pct
+Independent,286.39137663059694,0.0,0.0
+Real joint,278.5940443797665,7.797332250830436,100.0
+Placebo A (others 52 wks earlier),281.9063639754968,4.4850126551001495,57.51983512851442
+Placebo B (others random earlier date),283.7738615425911,2.6175150880058595,33.569367109206965
