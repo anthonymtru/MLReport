@@ -1,0 +1,2 @@
+number_of_archives,number_of_nonstandard_time_labels,2021_zone_total_mismatch_rows_gt_1MW,2021_mismatch_blocks,max_abs_2021_mismatch_MW,recommendation
+7,8,48,1,2359.831268999995,Inspect source labels and discrepancy blocks; do not auto-repair

@@ -1,0 +1,8 @@
+archive,unparseable_labels,invalid_hour_labels,nonzero_minutes,rows_with_24_00,rows_with_repeated_raw_label,days_not_24_rows,min_hours_per_day,max_hours_per_day
+Native_Load_2019.zip,1,1,1,365,0,1,23,24
+Native_Load_2020.zip,1,1,1,366,0,1,23,24
+Native_Load_2021.zip,1,1,1,365,0,1,23,24
+Native_Load_2022.zip,2,2,2,365,0,2,23,24
+Native_Load_2023.zip,1,1,1,365,0,1,23,24
+Native_Load_2024.zip,1,1,1,366,0,1,23,24
+Native_Load_2025.zip,1,1,1,365,0,1,23,24

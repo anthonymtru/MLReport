@@ -1,0 +1,8 @@
+archive,non_numeric_or_missing_cells,negative_or_zero_zone_cells,max_abs_total_difference_MW,mean_abs_total_difference_MW,rows_difference_gt_1_MW,rows_difference_gt_0_01_MW
+Native_Load_2019.zip,0,0,3.000008291564882e-06,5.794534216746295e-07,0,0
+Native_Load_2020.zip,0,0,3.0000010156072676e-06,5.734303064104882e-07,0,0
+Native_Load_2021.zip,0,0,2359.831268999995,7.035498686188717,48,48
+Native_Load_2022.zip,0,0,3.000008291564882e-06,5.792253457363822e-07,0,0
+Native_Load_2023.zip,0,0,3.000008291564882e-06,5.615313015676202e-07,0,0
+Native_Load_2024.zip,0,0,3.0000010156072676e-06,5.703568363863655e-07,0,0
+Native_Load_2025.zip,0,0,3.0000010156072676e-06,5.642711821814348e-07,0,0

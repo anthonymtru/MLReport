@@ -1,0 +1,29 @@
+{
+  "source": "ERCOT official native hourly load ZIP archives 2019\u20132025",
+  "unit": "MW",
+  "zones": [
+    "COAST",
+    "EAST",
+    "FWEST",
+    "NORTH",
+    "NCENT",
+    "SOUTH",
+    "SCENT",
+    "WEST"
+  ],
+  "row_id": "hour_index; global zero-based physical row order in source archives",
+  "timestamps": "Unmodified labels and source date/hour-ending parts; UTC not asserted",
+  "dst": "Keep all source records; skip target dates and immediately subsequent dates if day has 23/25 rows",
+  "forecast": "Daily origin at previous source-day HE24, 24 consecutive source rows ahead; 336/672 history",
+  "training": "2019\u20132023, exclude training samples whose 672-hour context or target intersects May 17\u201318 2021",
+  "validation": "2024 only for model selection",
+  "test": "2025 holdout; metrics not viewed before freeze",
+  "limitations": [
+    "Source records are retrospective and might have corrections",
+    "Source order has not been independently mapped to UTC",
+    "Weather, temperature, holidays and covariates not yet engineered"
+  ],
+  "training_examples": 1748,
+  "validation_origins": 362,
+  "holdout_origins": 361
+}

@@ -1,0 +1,8 @@
+archive,rows,columns,duplicate_full_rows,rows_with_any_null,raw_columns
+Native_Load_2019.zip,8760,10,0,0,"HourEnding, COAST, EAST, FWEST, NORTH, NCENT, SOUTH, SCENT, WEST, ERCOT"
+Native_Load_2020.zip,8784,10,0,0,"HourEnding, COAST, EAST, FWEST, NORTH, NCENT, SOUTH, SCENT, WEST, ERCOT"
+Native_Load_2021.zip,8760,10,0,0,"Hour Ending, COAST, EAST, FWEST, NORTH, NCENT, SOUTH, SCENT, WEST, ERCOT"
+Native_Load_2022.zip,8760,10,0,0,"Hour Ending, COAST, EAST, FWEST, NORTH, NCENT, SOUTH, SCENT, WEST, ERCOT"
+Native_Load_2023.zip,8760,10,0,0,"Hour Ending, COAST, EAST, FWEST, NORTH, NCENT, SOUTH, SCENT, WEST, ERCOT"
+Native_Load_2024.zip,8784,10,0,0,"Hour Ending, COAST, EAST, FWEST, NORTH, NCENT, SOUTH, SCENT, WEST, ERCOT"
+Native_Load_2025.zip,8760,10,0,0,"Hour Ending, COAST, EAST, FWEST, NORTH, NCENT, SOUTH, SCENT, WEST, ERCOT"
