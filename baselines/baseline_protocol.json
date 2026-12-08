@@ -1,0 +1,23 @@
+{
+  "seed": 42,
+  "history_lookback": 336,
+  "horizon": 24,
+  "model": "8 zone-specific LightGBM pooled across 24 horizons",
+  "feature_definition": "all lagged loads available as of origin; target calendar features known in advance",
+  "parameters": {
+    "n_estimators": 250,
+    "learning_rate": 0.05,
+    "num_leaves": 31,
+    "max_depth": -1,
+    "min_child_samples": 40,
+    "subsample": 1.0,
+    "colsample_bytree": 1.0,
+    "reg_lambda": 1.0,
+    "random_state": 42,
+    "n_jobs": -1,
+    "verbosity": -1
+  },
+  "train_origin_count": 1748,
+  "validation_origin_count": 362,
+  "test": "2025 was not loaded or scored in this notebook"
+}
