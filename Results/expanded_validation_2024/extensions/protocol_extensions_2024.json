@@ -1,0 +1,16 @@
+{
+  "evaluation_year": 2024,
+  "lookbacks_hours": [
+    336,
+    672
+  ],
+  "horizon_hours": 24,
+  "interval_levels_pct": [
+    50,
+    80,
+    90
+  ],
+  "timesfm_interval_notes": "50% interpolated from q20/q30 and q70/q80; 90% unavailable (native grid 0.1-0.9)",
+  "no_2025_test_loaded": true,
+  "status": "supplementary 2024 validation; frozen 2025 protocol unchanged"
+}
